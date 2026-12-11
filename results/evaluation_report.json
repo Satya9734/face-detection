@@ -1,0 +1,28 @@
+{
+  "dataset": "Labeled Faces in the Wild (LFW)",
+  "authorized_identities": 7,
+  "intruder_identities": 35,
+  "total_test_probes": 435,
+  "threshold": 0.65,
+  "clean_preprocessed": {
+    "true_acceptance_rate": 0.9923,
+    "false_acceptance_rate": 0.0,
+    "intruder_rejection_rate": 1.0,
+    "overall_identity_accuracy": 0.9908,
+    "roc_auc": 0.9995
+  },
+  "degraded_without_preprocessing": {
+    "true_acceptance_rate": 0.9359,
+    "false_acceptance_rate": 0.0222,
+    "intruder_rejection_rate": 0.9778,
+    "overall_identity_accuracy": 0.9402,
+    "roc_auc": 0.9917
+  },
+  "degraded_with_preprocessing": {
+    "true_acceptance_rate": 0.8923,
+    "false_acceptance_rate": 0.0,
+    "intruder_rejection_rate": 1.0,
+    "overall_identity_accuracy": 0.9034,
+    "roc_auc": 0.9835
+  }
+}

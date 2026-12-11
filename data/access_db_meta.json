@@ -1,0 +1,37 @@
+{
+  "George W Bush": {
+    "role": "Director",
+    "num_samples": 371,
+    "enrolled_at": "2026-12-11T12:04:25"
+  },
+  "Colin Powell": {
+    "role": "Security Lead",
+    "num_samples": 165,
+    "enrolled_at": "2026-12-11T12:04:36"
+  },
+  "Tony Blair": {
+    "role": "Senior Engineer",
+    "num_samples": 100,
+    "enrolled_at": "2026-12-11T12:04:43"
+  },
+  "Donald Rumsfeld": {
+    "role": "Admin",
+    "num_samples": 84,
+    "enrolled_at": "2026-12-11T12:04:50"
+  },
+  "Gerhard Schroeder": {
+    "role": "Researcher",
+    "num_samples": 76,
+    "enrolled_at": "2026-12-11T12:04:55"
+  },
+  "Ariel Sharon": {
+    "role": "Staff",
+    "num_samples": 53,
+    "enrolled_at": "2026-12-11T12:04:59"
+  },
+  "Hugo Chavez": {
+    "role": "Operator",
+    "num_samples": 49,
+    "enrolled_at": "2026-12-11T12:05:03"
+  }
+}
